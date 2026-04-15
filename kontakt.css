@@ -1,0 +1,331 @@
+/* ============================================================
+   KONTAKT.CSS — Kavárna Karolína — Contact subpage styles
+   ============================================================ */
+
+/* ── Page Hero ──────────────────────────────────────────────── */
+
+.kontakt-hero {
+  position: relative;
+  min-height: calc(75svh - var(--nav-height));
+  min-height: calc(75vh - var(--nav-height));
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  margin-top: var(--nav-height);
+}
+
+.kontakt-hero__bg {
+  position: absolute;
+  inset: 0;
+}
+
+.kontakt-hero__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+}
+
+.kontakt-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(43, 29, 23, 0.20) 0%,
+      rgba(43, 29, 23, 0.55) 60%,
+      rgba(43, 29, 23, 0.82) 100%
+    ),
+    linear-gradient(
+      110deg,
+      rgba(43, 29, 23, 0.95) 0%,
+      rgba(43, 29, 23, 0.65) 50%,
+      rgba(43, 29, 23, 0.18) 100%
+    );
+}
+
+.kontakt-hero__content {
+  position: relative;
+  z-index: 1;
+  color: var(--color-warm-white);
+  padding-block: clamp(3rem, 6vh, 5rem);
+  max-width: 720px;
+}
+
+.kontakt-hero__content .hero__tagline {
+  color: var(--color-caramel);
+  margin-bottom: var(--space-4);
+}
+
+.kontakt-hero__content h1 {
+  color: var(--color-warm-white);
+  margin-bottom: var(--space-6);
+  line-height: 1.12;
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.28);
+}
+
+.kontakt-hero__content h1 em {
+  color: var(--color-caramel);
+  font-style: italic;
+}
+
+.kontakt-hero__lead {
+  font-size: var(--text-lg);
+  color: var(--color-cream);
+  max-width: 600px;
+  opacity: 0.95;
+  line-height: 1.85;
+}
+
+/* ── Contact cards grid ─────────────────────────────────────── */
+
+.kontakt-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+  align-items: start;
+}
+
+@media (min-width: 640px) {
+  .kontakt-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-5);
+  }
+}
+
+.kontakt-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  padding: var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.kontakt-card--accent {
+  background: var(--gradient-dark);
+  border-color: transparent;
+}
+
+.kontakt-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background: rgba(197, 138, 60, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-caramel);
+  flex-shrink: 0;
+}
+
+.kontakt-card--accent .kontakt-card__icon {
+  background: rgba(197, 138, 60, 0.2);
+}
+
+.kontakt-card__title {
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--color-espresso);
+  margin-bottom: var(--space-1);
+}
+
+.kontakt-card--accent .kontakt-card__title {
+  color: var(--color-warm-white);
+}
+
+.kontakt-card__body {
+  flex: 1;
+}
+
+/* Hours table inside card */
+.kontakt-hours {
+  width: 100%;
+  font-size: var(--text-sm);
+  border-collapse: collapse;
+}
+
+.kontakt-hours tr {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.kontakt-hours tr:last-child {
+  border-bottom: none;
+}
+
+.kontakt-hours td {
+  padding: var(--space-1) 0;
+  color: var(--color-bark);
+  vertical-align: middle;
+}
+
+.kontakt-hours td:first-child {
+  padding-right: var(--space-3);
+  white-space: nowrap;
+}
+
+.kontakt-hours td:last-child {
+  text-align: right;
+  font-weight: 500;
+  color: var(--color-espresso);
+}
+
+.kontakt-hours tr.hours--closed td {
+  color: rgba(107, 91, 83, 0.5);
+}
+
+.kontakt-hours tr.hours--closed td:last-child {
+  color: rgba(107, 91, 83, 0.5);
+}
+
+/* Contact detail rows */
+.kontakt-detail {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-bark);
+}
+
+.kontakt-detail:last-child {
+  margin-bottom: 0;
+}
+
+.kontakt-detail__icon {
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-md);
+  background: rgba(197, 138, 60, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-caramel);
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.kontakt-detail a {
+  color: var(--color-espresso);
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.kontakt-detail a:hover {
+  color: var(--color-caramel);
+}
+
+.kontakt-detail__label {
+  display: block;
+  font-size: var(--text-xs);
+  color: var(--color-caramel);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+/* Social links in card */
+.kontakt-social {
+  display: flex;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+}
+
+.kontakt-social__link {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-bark);
+  transition: color var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.kontakt-social__link:hover {
+  color: var(--color-caramel);
+  border-color: var(--color-caramel);
+  background: rgba(197, 138, 60, 0.06);
+}
+
+
+/* ── Private events section ─────────────────────────────────── */
+
+.kontakt-events-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  .kontakt-events-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-10);
+  }
+}
+
+.kontakt-events__img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: var(--radius-xl);
+  display: block;
+  box-shadow: var(--shadow-lg);
+}
+
+.kontakt-events__text .section-label {
+  margin-bottom: var(--space-2);
+}
+
+.kontakt-events__text h2 {
+  margin-bottom: var(--space-3);
+}
+
+.kontakt-events__text p {
+  color: var(--color-bark);
+  line-height: 1.75;
+  margin-bottom: var(--space-3);
+  font-size: var(--text-base);
+}
+
+.kontakt-events__perks {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.kontakt-events__perk {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  color: var(--color-bark);
+}
+
+.kontakt-events__perk::before {
+  content: '';
+  width: 20px;
+  height: 20px;
+  background: rgba(197, 138, 60, 0.15);
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%23C58A3C' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='20 6 9 17 4 12'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* ── Reduced motion ─────────────────────────────────────────── */
+
+@media (prefers-reduced-motion: reduce) {
+  .kontakt-card,
+  .kontakt-social__link,
+  .kontakt-detail a {
+    transition: none !important;
+  }
+}

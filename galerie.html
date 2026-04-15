@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary meta -->
+  <title>Galerie — Kavárna Karolína</title>
+  <meta name="description"
+    content="Prohlédněte si galerii Kavárny Karolína — zákusky od Ivči, útulné prostory a naše svatební dorty. Každý snímek je pozvánka." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.kavarnakarolina.cz/galerie.html" />
+  <meta property="og:title" content="Galerie — Kavárna Karolína" />
+  <meta property="og:description"
+    content="Zákusky, prostory a svatební dorty — nahlédněte do světa Kavárny Karolína." />
+  <meta property="og:image" content="images/icons/og-image.jpg" />
+  <meta property="og:locale" content="cs_CZ" />
+  <meta property="og:site_name" content="Kavárna Karolína" />
+
+  <!-- Favicons -->
+  <link rel="icon" href="images/icons/logo.png" type="image/x-icon" />
+  <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap&subset=latin-ext" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="galerie.css" />
+</head>
+
+<body>
+
+  <!-- Skip to content -->
+  <a href="#hlavni-obsah" class="skip-link">Přejít na hlavní obsah</a>
+
+  <!-- ===================================================== -->
+  <!--  HEADER / NAVIGATION                                  -->
+  <!-- ===================================================== -->
+  <header class="site-header" id="site-header" role="banner">
+    <nav class="nav container" aria-label="Hlavní navigace">
+
+      <!-- Left: Logo -->
+      <a href="index.html" class="nav-logo" aria-label="Kavárna Karolína — domů">
+        <img src="images/icons/logo.png" alt="" class="nav-logo__img" aria-hidden="true" />
+        <span class="nav-logo__text">Kavárna Karolína</span>
+      </a>
+
+      <!-- Center: Main links -->
+      <div class="nav-links" id="nav-links" role="list">
+        <a href="index.html" class="nav-link" role="listitem">Domů</a>
+        <a href="nabidka.html" class="nav-link" role="listitem">Nabídka</a>
+        <a href="#galerie" class="nav-link" role="listitem">Galerie</a>
+        <a href="onas.html" class="nav-link" role="listitem">O nás</a>
+        <a href="kontakt.html" class="nav-link" role="listitem">Kontakt</a>
+        <!-- Mobile overlay CTAs -->
+        <a href="svatby.html" class="nav-link nav-link--accent nav-cta-mobile" role="listitem">Svatby</a>
+        <a href="https://kavarna-karolina.choiceqr.com/booking" class="nav-link nav-link--cta nav-cta-mobile"
+          role="listitem">Rezervovat</a>
+      </div>
+
+      <!-- Right: Desktop CTAs -->
+      <div class="nav-ctas">
+        <a href="svatby.html" class="nav-link nav-link--accent" aria-label="Svatby a dorty">Svatby</a>
+        <a href="https://kavarna-karolina.choiceqr.com/booking" class="nav-link nav-link--cta"
+          aria-label="Rezervovat místo online">Rezervovat</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Otevřít navigační menu" aria-expanded="false"
+        aria-controls="nav-links">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+
+    </nav>
+  </header>
+
+  <!-- ===================================================== -->
+  <!--  MAIN CONTENT                                         -->
+  <!-- ===================================================== -->
+  <main id="hlavni-obsah">
+
+    <!-- ─── PAGE HERO ───────────────────────────────────── -->
+    <section class="galerie-hero" aria-label="Galerie kavárny">
+
+      <div class="galerie-hero__bg" role="img" aria-label="Interiér Kavárny Karolína">
+        <img src="images/gallery/1.jpg" alt="" loading="eager" width="1200" height="800" />
+        <div class="galerie-hero__overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container galerie-hero__content">
+        <p class="hero__tagline font-accent">Každý snímek je pozvánka</p>
+        <h1>Naše <em>galerie</em></h1>
+        <p class="galerie-hero__lead">
+          Zákusky, prostory i sváteční dorty — nahlédněte do světa, který na vás čeká.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- ─── GALLERY SECTIONS ────────────────────────────── -->
+    <section class="section" id="galerie" aria-label="Galerie fotografií">
+      <div class="container">
+
+        <!-- In-page anchor nav -->
+        <nav class="galerie-anchors" aria-label="Kategorie galerie">
+          <a href="#svatebni-dorty" class="galerie-anchor">Svatební dorty</a>
+          <a href="#zakusky" class="galerie-anchor">Zákusky</a>
+          <a href="#prostory" class="galerie-anchor">Prostory</a>
+        </nav>
+
+        <!-- ─── Svatební dorty ──────────────────────────── -->
+        <div class="galerie-category" id="svatebni-dorty">
+
+          <header class="galerie-category__header reveal">
+            <span class="section-label">Váš den, váš dort</span>
+            <h2>Svatební dorty</h2>
+            <p class="galerie-category__lead">
+              Každý dort navrhujeme individuálně — od prvního rozhovoru až po slavnostní výsledek.
+              Ochutnat je možné na degustaci.
+            </p>
+          </header>
+
+          <div class="gallery-grid reveal">
+
+            <!-- Dort 1 -->
+            <figure class="gallery-item" data-full="images/weddings/dort1.jpg"
+              data-caption="Svatební dort — elegantní a jedinečný, šitý přesně na přání">
+              <img class="gallery-item__img" src="images/weddings/dort1.jpg"
+                alt="Elegantní svatební dort připravený Kavárnou Karolína" loading="lazy" width="1920" height="1080" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Svatební dort</span>
+                <span class="gallery-item__sub">Šitý přesně na přání</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+            <!-- Dort 2 — nahraďte vlastní fotografií -->
+            <figure class="gallery-item" data-full="images/weddings/dort2.jpg"
+              data-caption="Patrový dort — vícepatrová elegance pro velký den">
+              <img class="gallery-item__img" src="images/weddings/dort2.jpg" alt="Patrový svatební dort" loading="lazy"
+                width="1920" height="1080" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Patrový dort</span>
+                <span class="gallery-item__sub">Vícepatrová elegance</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+            <!-- Dort 3 — nahraďte vlastní fotografií -->
+            <figure class="gallery-item" data-full="images/weddings/dort3.jpeg"
+              data-caption="Rustikální dort — přírodní dekory a jemné květinové motivy">
+              <img class="gallery-item__img" src="images/weddings/dort3.jpeg"
+                alt="Rustikální svatební dort s přírodními dekorami" loading="lazy" width="1920" height="1080" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Rustikální dort</span>
+                <span class="gallery-item__sub">Přírodní dekory a květiny</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+            <!-- Dort 4 — nahraďte vlastní fotografií -->
+            <figure class="gallery-item" data-full="images/weddings/dort4.jpg"
+              data-caption="Čokoládový dort — bohatá chuť s jemnou dekorací">
+              <img class="gallery-item__img" src="images/weddings/dort4.jpg" alt="Čokoládový svatební dort"
+                loading="lazy" width="1920" height="1080" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Čokoládový dort</span>
+                <span class="gallery-item__sub">Bohatá chuť, jemná dekorace</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+          </div><!-- /.gallery-grid -->
+
+          <div class="reveal" style="margin-top: var(--space-6);">
+            <a href="svatby.html" class="btn btn--accent">Poptat svatební dort</a>
+          </div>
+
+        </div><!-- /#svatebni-dorty -->
+
+        <!-- ─── Zákusky ─────────────────────────────────── -->
+        <div class="galerie-category" id="zakusky">
+
+          <header class="galerie-category__header reveal">
+            <span class="section-label">Domácí, čerstvé, s láskou</span>
+            <h2>Zákusky</h2>
+            <p class="galerie-category__lead">
+              Ivča peče každý den znovu — z kvalitních surovin a s detailní péčí o každý dezert.
+            </p>
+          </header>
+
+          <div class="gallery-grid reveal">
+
+            <!-- Rafaelo dortík -->
+            <figure class="gallery-item" data-full="images/drinks/dort.jpg"
+              data-caption="Rafaelo dortík — lehký, jemný, kokosový">
+              <img class="gallery-item__img" src="images/drinks/dort.jpg" alt="Rafaelo dortík — jemný kokosový dezert"
+                loading="lazy" width="600" height="750" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Rafaelo dortík</span>
+                <span class="gallery-item__sub">Lehký a jemný — dokonale vyvážený</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+            <!-- Flat White -->
+            <figure class="gallery-item" data-full="images/drinks/dort2.jpg"
+              data-caption="Zmrzlinový pohár — Krémová svěžest — sladké osvěžení">
+              <img class="gallery-item__img" src="images/drinks/dort2.jpg" alt="Zmrzlinový pohár" loading="lazy"
+                width="600" height="750" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Zmrzlinový pohár</span>
+                <span class="gallery-item__sub">Krémová svěžest — sladké osvěžení</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+            <!-- Espresso -->
+            <figure class="gallery-item" data-full="images/drinks/dort3.jpg"
+              data-caption="Jahodový tart — Čerstvé jahody — letní lehkost">
+              <img class="gallery-item__img" src="images/drinks/dort3.jpg" alt="Jahodový tart" loading="lazy"
+                width="400" height="300" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Jahodový tart</span>
+                <span class="gallery-item__sub">Čerstvé jahody — letní lehkost</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+            <figure class="gallery-item" data-full="images/drinks/dort4.jpg"
+              data-caption="Domácí štrúdl — radiční chuť — poctivá sladkost">
+              <img class="gallery-item__img" src="images/drinks/dort4.jpg" alt="Domácí štrúdl" loading="lazy"
+                width="1920" height="1080" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Domácí štrúdl</span>
+                <span class="gallery-item__sub">Tradiční chuť — poctivá sladkost</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+          </div><!-- /.gallery-grid -->
+
+        </div><!-- /#zakusky -->
+
+        <!-- ─── Prostory ────────────────────────────────── -->
+        <div class="galerie-category" id="prostory">
+
+          <header class="galerie-category__header reveal">
+            <span class="section-label">45 míst, tři sály, jeden pocit domova</span>
+            <h2>Prostory</h2>
+            <p class="galerie-category__lead">
+              Teplé dřevo, měkké světlo a vůně kávy — každý kout kavárny má svoji atmosféru.
+            </p>
+          </header>
+
+          <div class="gallery-grid reveal">
+
+            <!-- Hlavní interiér -->
+            <figure class="gallery-item" data-full="images/hero/hero.webp"
+              data-caption="Interiér kavárny — teplá a útulná atmosféra">
+              <img class="gallery-item__img" src="images/hero/hero.webp"
+                alt="Útulný interiér kavárny Karolína s teplým světlem" loading="lazy" width="1920" height="1080" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Interiér kavárny</span>
+                <span class="gallery-item__sub">Teplá a útulná atmosféra</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+            <!-- Hlavní sál -->
+            <figure class="gallery-item" data-full="images/gallery/1.jpg"
+              data-caption="Hlavní sál — 30 míst s masivními dřevěnými stoly">
+              <img class="gallery-item__img" src="images/gallery/1.jpg" alt="Hlavní sál kavárny s dřevěnými stoly"
+                loading="lazy" width="600" height="338" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Hlavní sál</span>
+                <span class="gallery-item__sub">30 míst</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+            <!-- Bílý salónek -->
+            <figure class="gallery-item" data-full="images/gallery/2.jpg"
+              data-caption="Bílý salónek — soukromý prostor pro až 15 osob, zdarma k pronájmu">
+              <img class="gallery-item__img" src="images/gallery/2.jpg" alt="Bílý salónek pro soukromé akce"
+                loading="lazy" width="600" height="338" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Bílý salónek</span>
+                <span class="gallery-item__sub">Až 15 osob — zdarma k pronájmu</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+            <!-- Dětský koutek -->
+            <figure class="gallery-item" data-full="images/gallery/3.jpg"
+              data-caption="Dětský koutek — bezpečný prostor pro nejmenší hosty">
+              <img class="gallery-item__img" src="images/gallery/3.jpg" alt="Dětský koutek v kavárně" loading="lazy"
+                width="600" height="338" />
+              <div class="gallery-item__overlay" aria-hidden="true">
+                <span class="gallery-item__caption">Dětský koutek</span>
+                <span class="gallery-item__sub">Bezpečný a klidný prostor</span>
+              </div>
+              <div class="gallery-item__zoom" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </div>
+            </figure>
+
+          </div><!-- /.gallery-grid -->
+
+        </div><!-- /#prostory -->
+
+      </div>
+    </section><!-- /#galerie -->
+
+    <!-- ─── BOTTOM CTA ───────────────────────────────────── -->
+    <section class="section section--alt galerie-cta-section" aria-labelledby="galerie-cta-heading">
+      <div class="container">
+        <span class="section-label">Přijďte nás navštívit</span>
+        <h2 id="galerie-cta-heading" class="reveal">Zažijte to naživo</h2>
+        <p class="section-lead reveal" style="max-width: 520px; margin-inline: auto;">
+          Žádná fotografie nevystihne vůni čerstvé kávy a teplo, které v kavárně cítíte.
+          Rezervujte si místo a přijďte se přesvědčit osobně.
+        </p>
+        <div class="galerie-cta-btns reveal">
+          <a href="https://kavarna-karolina.choiceqr.com/booking" target="_blank" rel="noopener noreferrer"
+            class="btn btn--primary">Rezervovat místo</a>
+          <a href="nabidka.html" class="btn btn--ghost-dark">Prohlédnout nabídku</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================== -->
+  <!--  FOOTER                                               -->
+  <!-- ===================================================== -->
+  <footer class="site-footer" id="site-footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <p class="footer-brand__name">Kavárna Karolína</p>
+          <p class="footer-brand__tagline">...s námi cítíš víc</p>
+          <p class="footer-brand__desc">Útulná kavárna s příběhem. Přijďte na šálek dobré kávy, domácí dezert nebo si
+            rezervujte Bílý salónek pro vaši soukromou akci.</p>
+          <nav class="footer-social" aria-label="Sociální sítě">
+            <a href="#" class="footer-social__link" aria-label="Facebook" rel="noopener noreferrer" target="_blank">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="#" class="footer-social__link" aria-label="Instagram" rel="noopener noreferrer" target="_blank">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+          </nav>
+        </div>
+
+        <div>
+          <p class="footer-contact__heading">Kontakt</p>
+
+          <div class="footer-contact__item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>
+              <a href="https://www.google.com/maps/place/Kav%C3%A1rna+Karol%C3%ADna/@49.9742226,16.3946702,19.5z"
+                target="_blank" rel="noopener noreferrer">Lochmanova 1400, 562 01, Ústí nad Orlicí</a>
+            </span>
+          </div>
+
+          <div class="footer-contact__item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span><a href="tel:+420778481839">+420 778 481 839</a></span>
+          </div>
+
+          <div class="footer-hours" aria-label="Otevírací doba">
+            <div class="footer-hours__row"><strong>Pondělí</strong><span>Zavřeno</span></div>
+            <div class="footer-hours__row"><strong>Út — Čt, Ne</strong><span>9:00 — 19:00</span></div>
+            <div class="footer-hours__row"><strong>Pá — So</strong><span>9:00 — 21:00</span></div>
+          </div>
+        </div>
+
+      </div><!-- /.footer-grid -->
+
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2024</span> Kavárna Karolína. Všechna práva vyhrazena.</span>
+        <span>Designed by FuxaStudio</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Sticky mobile CTA bar -->
+  <div class="sticky-cta sticky-cta--hidden" id="sticky-cta" aria-label="Rychlé akce">
+    <a href="tel:+420778481839" class="sticky-cta__btn sticky-cta__btn--phone" aria-label="Zavolat nám">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+      <span>Zavolat</span>
+    </a>
+    <a href="https://kavarna-karolina.choiceqr.com/booking" target="_blank" rel="noopener noreferrer"
+      class="sticky-cta__btn sticky-cta__btn--reserve">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+        <line x1="16" y1="2" x2="16" y2="6" />
+        <line x1="8" y1="2" x2="8" y2="6" />
+        <line x1="3" y1="10" x2="21" y2="10" />
+      </svg>
+      <span>Rezervovat</span>
+    </a>
+  </div>
+
+  <!-- Scroll-to-top button -->
+  <button class="scroll-top" id="scroll-top" aria-label="Přejít nahoru na začátek stránky">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Shared scripts (nav, lightbox, scroll, reveal) -->
+  <script src="script.js" defer></script>
+
+  <!-- In-page anchor highlight -->
+  <script>
+    (function () {
+      'use strict';
+
+      var anchors = Array.from(document.querySelectorAll('.galerie-anchor'));
+      var categories = anchors.map(function (a) {
+        return document.querySelector(a.getAttribute('href'));
+      });
+
+      if (!anchors.length || !categories.length) return;
+
+      function setActive(el) {
+        anchors.forEach(function (a) { a.classList.remove('is-active'); });
+        if (el) el.classList.add('is-active');
+      }
+
+      var observer = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            var idx = categories.indexOf(entry.target);
+            if (idx !== -1) setActive(anchors[idx]);
+          }
+        });
+      }, { rootMargin: '-30% 0px -60% 0px', threshold: 0 });
+
+      categories.forEach(function (c) { if (c) observer.observe(c); });
+
+      // Set first active by default
+      setActive(anchors[0]);
+    })();
+  </script>
+
+</body>
+
+</html>

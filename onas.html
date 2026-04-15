@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary meta -->
+  <title>O nás — Kavárna Karolína</title>
+  <meta name="description"
+    content="Příběh Kavárny Karolína — od učitelky k zakladatelce útulné kavárny. Poznejte Karolínu, Ivču a celý tým, který každý den tvoří toto místo." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.kavarnakarolina.cz/onas.html" />
+  <meta property="og:title" content="O nás — Kavárna Karolína" />
+  <meta property="og:description"
+    content="Od učitelky k zakladatelce — příběh Karolíny a kavárny, která se stala domovem pro celé město." />
+  <meta property="og:image" content="images/icons/og-image.jpg" />
+  <meta property="og:locale" content="cs_CZ" />
+  <meta property="og:site_name" content="Kavárna Karolína" />
+
+  <!-- Favicons -->
+  <link rel="icon" href="images/icons/logo.png" type="image/x-icon" />
+  <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap&subset=latin-ext" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="onas.css" />
+</head>
+
+<body>
+
+  <!-- Skip to content -->
+  <a href="#hlavni-obsah" class="skip-link">Přejít na hlavní obsah</a>
+
+  <!-- ===================================================== -->
+  <!--  HEADER / NAVIGATION                                  -->
+  <!-- ===================================================== -->
+  <header class="site-header" id="site-header" role="banner">
+    <nav class="nav container" aria-label="Hlavní navigace">
+
+      <!-- Left: Logo -->
+      <a href="index.html" class="nav-logo" aria-label="Kavárna Karolína — domů">
+        <img src="images/icons/logo.png" alt="" class="nav-logo__img" aria-hidden="true" />
+        <span class="nav-logo__text">Kavárna Karolína</span>
+      </a>
+
+      <!-- Center: Main links -->
+      <div class="nav-links" id="nav-links" role="list">
+        <a href="index.html" class="nav-link" role="listitem">Domů</a>
+        <a href="nabidka.html" class="nav-link" role="listitem">Nabídka</a>
+        <a href="galerie.html" class="nav-link" role="listitem">Galerie</a>
+        <a href="#onas" class="nav-link" role="listitem">O nás</a>
+        <a href="kontakt.html" class="nav-link" role="listitem">Kontakt</a>
+        <!-- Mobile overlay CTAs -->
+        <a href="svatby.html" class="nav-link nav-link--accent nav-cta-mobile" role="listitem">Svatby</a>
+        <a href="https://kavarna-karolina.choiceqr.com/booking" class="nav-link nav-link--cta nav-cta-mobile"
+          role="listitem">Rezervovat</a>
+      </div>
+
+      <!-- Right: Desktop CTAs -->
+      <div class="nav-ctas">
+        <a href="svatby.html" class="nav-link nav-link--accent" aria-label="Svatby a dorty">Svatby</a>
+        <a href="https://kavarna-karolina.choiceqr.com/booking" class="nav-link nav-link--cta"
+          aria-label="Rezervovat místo online">Rezervovat</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Otevřít navigační menu" aria-expanded="false"
+        aria-controls="nav-links">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+
+    </nav>
+  </header>
+
+  <!-- ===================================================== -->
+  <!--  MAIN CONTENT                                         -->
+  <!-- ===================================================== -->
+  <main id="hlavni-obsah">
+
+    <!-- ─── PAGE HERO ───────────────────────────────────── -->
+    <section class="onas-hero" aria-label="O Kavárně Karolína">
+
+      <div class="onas-hero__bg" role="img" aria-label="Karolína připravuje kávu za barem">
+        <img src="images/story/about.jpeg" alt="" loading="eager" width="1200" height="1500" />
+        <div class="onas-hero__overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container onas-hero__content">
+        <p class="hero__tagline font-accent">S láskou od roku 2018</p>
+        <h1>Naše <em>kavárna</em>,<br />náš příběh</h1>
+        <p class="onas-hero__lead">
+          Místo, kde se káva bere vážně, dezerty se pečou každý den
+          a každý host odchází s pocitem, že byl skutečně vítán.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- ─── MAIN SECTION ─────────────────────────────────── -->
+    <section class="section" id="onas" aria-labelledby="pribeh-heading">
+      <div class="container">
+
+        <!-- Story: text left, photo right -->
+        <div class="onas-story-grid">
+
+          <div class="reveal">
+            <span class="section-label">Náš příběh</span>
+            <h2 id="pribeh-heading">Příběh, který začal u šálku kávy</h2>
+            <hr class="divider" aria-hidden="true" style="margin-block: var(--space-4);" />
+
+            <div class="story-full__text">
+              <p>Karolína učila deset let na základní škole. Milovala svou práci, milovala děti — ale vždy věděla, že
+                jednou chce vytvořit místo, kde se lidé budou cítit jako doma. Místo, kam chodí nejen pro kafe, ale i
+                pro klid, teplo a pocit, že tam prostě patří.</p>
+
+              <p>Káva byla od začátku její vášeň. Ráno před školou, odpoledne po ní — vždy s šálkem v ruce a myšlenkami
+                plnými snů o vlastní kavárně. Postupně se naučila rozlišovat varietály, studovala přípravu a
+                navštěvovala
+                specializované barista kurzy po celé České republice.</p>
+
+              <p>V roce 2018 udělala skok víry. Kavárna Karolína otevřela své dveře v Ústí nad Orlicí a od prvního
+                dne bylo jasné: toto místo je jiné. Teplé, upřímné, živé — a s kávou, která to myslí vážně.</p>
+
+              <p>Dnes je kavárna domovem pro stovky pravidelných hostů, místem pro rodinné oslavy, firemní setkání
+                i klidné ranní chvíle s knihou. A pořád je tu Karolína — za barem, s úsměvem a šálkem připraveným
+                přesně tak, jak máte rádi.</p>
+            </div>
+
+            <blockquote class="story-full__quote">
+              <p>„Chtěla jsem vytvořit místo, kde si každý může na chvíli vydechnout — a odejít s pocitem, že byl
+                opravdu vítán."</p>
+              <cite>— Karolína, zakladatelka</cite>
+            </blockquote>
+          </div>
+
+          <div class="story-full__image reveal reveal-delay-1">
+            <div class="story-full__image-frame">
+              <img src="images/story/about.jpeg" alt="Karolína připravuje kávu za barem" loading="lazy" width="600"
+                height="750" />
+            </div>
+          </div>
+
+        </div><!-- /.onas-story-grid -->
+
+        <!-- Timeline: horizontal milestone cards -->
+        <div class="onas-timeline reveal">
+          <span class="section-label">Jak to začalo</span>
+          <h3 class="onas-timeline__heading">Milníky naší cesty</h3>
+
+          <div class="timeline-h">
+
+            <div class="timeline-h__item">
+              <span class="timeline-h__year">2008 — 2017</span>
+              <h4 class="timeline-h__title">Deset let ve třídě</h4>
+              <p class="timeline-h__desc">Karolína vyučuje na základní škole a zároveň objevuje vášeň pro specialitní
+                kávu — kurzy, degustace, první domácí pokusy.</p>
+            </div>
+
+            <div class="timeline-h__item">
+              <span class="timeline-h__year">2018</span>
+              <h4 class="timeline-h__title">Otevření kavárny</h4>
+              <p class="timeline-h__desc">Kavárna Karolína otevírá dveře v Lochmanova ulici. Od prvního dne plná hostů a
+                plná lásky ke kávě.</p>
+            </div>
+
+            <div class="timeline-h__item">
+              <span class="timeline-h__year">2020</span>
+              <h4 class="timeline-h__title">Bílý salónek</h4>
+              <p class="timeline-h__desc">Vzniká soukromý salonek pro až 15 hostů — narozeniny, firemní obědy, malé
+                oslavy. Zdarma k pronájmu.</p>
+            </div>
+
+            <div class="timeline-h__item">
+              <span class="timeline-h__year">2021</span>
+              <h4 class="timeline-h__title">Ivča & dezerty</h4>
+              <p class="timeline-h__desc">Do týmu přichází Ivča — šikovná cukrářka, která každý den peče čerstvé zákusky
+                z těch nejlepších surovin.</p>
+            </div>
+
+            <div class="timeline-h__item">
+              <span class="timeline-h__year">Dnes</span>
+              <h4 class="timeline-h__title">Stovky věrných hostů</h4>
+              <p class="timeline-h__desc">45 míst, tři sály a komunita lidí, kteří se vracejí znovu a znovu. Pořád
+                stejný závazek: kvalita a teplo.</p>
+            </div>
+
+          </div>
+        </div><!-- /.onas-timeline -->
+
+      </div>
+    </section>
+
+    <!-- ─── STATS STRIP ───────────────────────────────────── -->
+    <div class="onas-stats" aria-label="Kavárna v číslech">
+      <div class="container">
+        <div class="onas-stats__grid">
+
+          <div class="reveal">
+            <span class="onas-stat__number">2018</span>
+            <span class="onas-stat__label">Rok otevření</span>
+          </div>
+
+          <div class="reveal reveal-delay-1">
+            <span class="onas-stat__number">45</span>
+            <span class="onas-stat__label">Míst k sezení</span>
+          </div>
+
+          <div class="reveal reveal-delay-2">
+            <span class="onas-stat__number">3</span>
+            <span class="onas-stat__label">Sály a prostory</span>
+          </div>
+
+          <div class="reveal reveal-delay-3">
+            <span class="onas-stat__number">100%</span>
+            <span class="onas-stat__label">Arabica v každém šálku</span>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── VALUES ───────────────────────────────────────── -->
+    <section class="section section--alt" aria-labelledby="hodnoty-heading">
+      <div class="container">
+
+        <header class="section-header section-header--center reveal">
+          <span class="section-label">Co nás definuje</span>
+          <h2 id="hodnoty-heading">Naše hodnoty</h2>
+          <p class="section-lead">Tři věci, které nikdy nekompromitujeme — bez ohledu na den nebo denní dobu.</p>
+        </header>
+
+        <div class="values-grid">
+
+          <article class="value-card reveal">
+            <div class="value-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1" />
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z" />
+                <line x1="6" y1="1" x2="6" y2="4" />
+                <line x1="10" y1="1" x2="10" y2="4" />
+                <line x1="14" y1="1" x2="14" y2="4" />
+              </svg>
+            </div>
+            <h3 class="value-card__title">Kvalitní káva</h3>
+            <p class="value-card__desc">Pracujeme výhradně se 100% arabicou od prověřených pražíren. Každý šálek
+              je připravený s přesností a péčí — od dávkování po teplotu vody. Žádné kompromisy.</p>
+          </article>
+
+          <article class="value-card reveal reveal-delay-1">
+            <div class="value-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <h3 class="value-card__title">Domácí pečení</h3>
+            <p class="value-card__desc">Ivča peče každý den čerstvě a s láskou. Z kvalitních surovin, bez
+              zbytečných přídavků — jen to, co vskutku chutná. Každý dezert je malé umělecké dílo.</p>
+          </article>
+
+          <article class="value-card reveal reveal-delay-2">
+            <div class="value-card__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <h3 class="value-card__title">Přívětivé prostředí</h3>
+            <p class="value-card__desc">Kavárna je místo pro všechny — rodiny s dětmi, studenty, seniory,
+              pracovní skupiny i páry. Každý host je u nás vítán a obsloužen s upřímnou péčí.</p>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── TEAM ──────────────────────────────────────────── -->
+    <section class="section" aria-labelledby="tym-heading">
+      <div class="container">
+
+        <header class="section-header section-header--center reveal">
+          <span class="section-label">Lidé za kavárnou</span>
+          <h2 id="tym-heading">Náš tým</h2>
+          <p class="section-lead">Malý tým s velkým srdcem — každý den pro vás.</p>
+        </header>
+
+        <div class="team-grid">
+
+          <!-- Karolína -->
+          <article class="team-card reveal">
+            <img class="team-card__photo" src="images/story/about.jpeg" alt="Karolína připravuje kávu za barem"
+              loading="lazy" width="600" height="750" />
+            <div class="team-card__body">
+              <h3 class="team-card__name">Karolína</h3>
+              <span class="team-card__role">Zakladatelka &amp; hlavní barista</span>
+              <p class="team-card__bio">Bývalá učitelka, která vyměnila třídu za bar. Kávu připravuje s matematickou
+                přesností a učitelskou trpělivostí. Zná jménem každého svého stammgasta a ví, co má kdo nejraději —
+                ještě dřív, než stačí otevřít ústa.</p>
+            </div>
+          </article>
+
+          <!-- Ivča -->
+          <article class="team-card reveal reveal-delay-1">
+            <img class="team-card__photo" src="images/story/ivca.jpg" alt="Ivča" loading="lazy" width="600"
+              height="750" />
+            <div class="team-card__body">
+              <h3 class="team-card__name">Ivča</h3>
+              <span class="team-card__role">Cukrářka &amp; pekařka</span>
+              <p class="team-card__bio">Každé ráno přichází jako první — aby byl dort čerstvý, křehký koláč vonný
+                a vitríny plné radosti. Peče z nejlepších surovin, které sežene, a do každého výrobku vkládá
+                kousek srdce. Hosté o jejích zákuscích říkají, že nemají v Ústí konkurenci.</p>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ─── BOTTOM CTA ───────────────────────────────────── -->
+    <section class="section section--alt onas-cta-section" aria-labelledby="onas-cta-heading">
+      <div class="container">
+        <span class="section-label">Přijďte nás poznat</span>
+        <h2 id="onas-cta-heading" class="reveal">Uvidíme se v kavárně</h2>
+        <p class="section-lead reveal" style="max-width: 520px; margin-inline: auto;">
+          Žádný příběh na webu nevystihne atmosféru kavárny jako návštěva. Přijďte na šálek,
+          nechte se obsloužit a přesvědčte se sami.
+        </p>
+        <div class="onas-cta-btns reveal">
+          <a href="https://kavarna-karolina.choiceqr.com/booking" target="_blank" rel="noopener noreferrer"
+            class="btn btn--primary">Rezervovat místo</a>
+          <a href="nabidka.html" class="btn btn--ghost-dark">Prohlédnout nabídku</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================== -->
+  <!--  FOOTER                                               -->
+  <!-- ===================================================== -->
+  <footer class="site-footer" id="site-footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <p class="footer-brand__name">Kavárna Karolína</p>
+          <p class="footer-brand__tagline">...s námi cítíš víc</p>
+          <p class="footer-brand__desc">Útulná kavárna s příběhem. Přijďte na šálek dobré kávy, domácí dezert nebo si
+            rezervujte Bílý salónek pro vaši soukromou akci.</p>
+          <nav class="footer-social" aria-label="Sociální sítě">
+            <a href="#" class="footer-social__link" aria-label="Facebook" rel="noopener noreferrer" target="_blank">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="#" class="footer-social__link" aria-label="Instagram" rel="noopener noreferrer" target="_blank">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+          </nav>
+        </div>
+
+        <div>
+          <p class="footer-contact__heading">Kontakt</p>
+
+          <div class="footer-contact__item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>
+              <a href="https://www.google.com/maps/place/Kav%C3%A1rna+Karol%C3%ADna/@49.9742226,16.3946702,19.5z"
+                target="_blank" rel="noopener noreferrer">Lochmanova 1400, 562 01, Ústí nad Orlicí</a>
+            </span>
+          </div>
+
+          <div class="footer-contact__item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span><a href="tel:+420778481839">+420 778 481 839</a></span>
+          </div>
+
+          <div class="footer-hours" aria-label="Otevírací doba">
+            <div class="footer-hours__row"><strong>Pondělí</strong><span>Zavřeno</span></div>
+            <div class="footer-hours__row"><strong>Út — Čt, Ne</strong><span>9:00 — 19:00</span></div>
+            <div class="footer-hours__row"><strong>Pá — So</strong><span>9:00 — 21:00</span></div>
+          </div>
+        </div>
+
+      </div><!-- /.footer-grid -->
+
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2024</span> Kavárna Karolína. Všechna práva vyhrazena.</span>
+        <span>Designed by FuxaStudio</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Sticky mobile CTA bar -->
+  <div class="sticky-cta sticky-cta--hidden" id="sticky-cta" aria-label="Rychlé akce">
+    <a href="tel:+420778481839" class="sticky-cta__btn sticky-cta__btn--phone" aria-label="Zavolat nám">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+      <span>Zavolat</span>
+    </a>
+    <a href="https://kavarna-karolina.choiceqr.com/booking" target="_blank" rel="noopener noreferrer"
+      class="sticky-cta__btn sticky-cta__btn--reserve">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+        <line x1="16" y1="2" x2="16" y2="6" />
+        <line x1="8" y1="2" x2="8" y2="6" />
+        <line x1="3" y1="10" x2="21" y2="10" />
+      </svg>
+      <span>Rezervovat</span>
+    </a>
+  </div>
+
+  <!-- Scroll-to-top button -->
+  <button class="scroll-top" id="scroll-top" aria-label="Přejít nahoru na začátek stránky">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Shared scripts (nav, lightbox, scroll, reveal) -->
+  <script src="script.js" defer></script>
+
+</body>
+
+</html>

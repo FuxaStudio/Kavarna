@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Primary meta -->
+  <title>Nabídka — Kavárna Karolína</title>
+  <meta name="description"
+    content="Kompletní nabídka Kavárny Karolína — 100% arabica, prémiové čaje, domácí dezerty a vydatné snídaně. Vše čerstvě připraveno s láskou." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.kavarnakarolina.cz/nabidka.html" />
+  <meta property="og:title" content="Nabídka — Kavárna Karolína" />
+  <meta property="og:description" content="Káva, čaj, domácí dezerty a snídaně. Přijďte se přesvědčit osobně." />
+  <meta property="og:image" content="images/icons/og-image.jpg" />
+  <meta property="og:locale" content="cs_CZ" />
+  <meta property="og:site_name" content="Kavárna Karolína" />
+
+  <!-- Favicons -->
+  <link rel="icon" href="images/icons/logo.png" type="image/x-icon" />
+  <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap&subset=latin-ext" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="nabidka.css" />
+</head>
+
+<body>
+
+  <!-- Skip to content -->
+  <a href="#hlavni-obsah" class="skip-link">Přejít na hlavní obsah</a>
+
+  <!-- ===================================================== -->
+  <!--  HEADER / NAVIGATION                                  -->
+  <!-- ===================================================== -->
+  <header class="site-header" id="site-header" role="banner">
+    <nav class="nav container" aria-label="Hlavní navigace">
+
+      <!-- Left: Logo -->
+      <a href="index.html" class="nav-logo" aria-label="Kavárna Karolína — domů">
+        <img src="images/icons/logo.png" alt="" class="nav-logo__img" aria-hidden="true" />
+        <span class="nav-logo__text">Kavárna Karolína</span>
+      </a>
+
+      <!-- Center: Main links -->
+      <div class="nav-links" id="nav-links" role="list">
+        <a href="index.html" class="nav-link" role="listitem">Domů</a>
+        <a href="#nabidka" class="nav-link" role="listitem">Nabídka</a>
+        <a href="galerie.html" class="nav-link" role="listitem">Galerie</a>
+        <a href="onas.html" class="nav-link" role="listitem">O nás</a>
+        <a href="kontakt.html" class="nav-link" role="listitem">Kontakt</a>
+        <!-- Mobile overlay CTAs -->
+        <a href="svatby.html" class="nav-link nav-link--accent nav-cta-mobile" role="listitem">Svatby</a>
+        <a href="https://kavarna-karolina.choiceqr.com/booking" class="nav-link nav-link--cta nav-cta-mobile"
+          role="listitem">Rezervovat</a>
+      </div>
+
+      <!-- Right: Desktop CTAs -->
+      <div class="nav-ctas">
+        <a href="svatby.html" class="nav-link nav-link--accent" aria-label="Svatby a dorty">Svatby</a>
+        <a href="https://kavarna-karolina.choiceqr.com/booking" class="nav-link nav-link--cta"
+          aria-label="Rezervovat místo online">Rezervovat</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Otevřít navigační menu" aria-expanded="false"
+        aria-controls="nav-links">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+
+    </nav>
+  </header>
+
+  <!-- ===================================================== -->
+  <!--  MAIN CONTENT                                         -->
+  <!-- ===================================================== -->
+  <main id="hlavni-obsah">
+
+    <!-- ─── PAGE HERO ───────────────────────────────────── -->
+    <section class="menu-hero" aria-label="Nabídka kavárny">
+
+      <div class="menu-hero__bg" role="img" aria-label="Šálek Flat White z Kavárny Karolína">
+        <img src="images/drinks/flat white.jpg" alt="" loading="eager" width="1200" height="800" />
+        <div class="menu-hero__overlay" aria-hidden="true"></div>
+      </div>
+
+      <div class="container menu-hero__content">
+        <p class="hero__tagline font-accent">Vybírejte s chutí</p>
+        <h1>Naše <em>nabídka</em></h1>
+        <p class="menu-hero__lead">
+          Vše připravujeme čerstvě, z kvalitních surovin a s láskou ke každému šálku i soustu.
+        </p>
+      </div>
+
+    </section>
+
+    <!-- ─── MENU ────────────────────────────────────────── -->
+    <section class="section" id="nabidka" aria-labelledby="menu-heading">
+      <div class="container">
+
+        <!-- Visually hidden heading for screen readers -->
+        <h2 id="menu-heading" class="sr-only">Kompletní nabídka</h2>
+
+        <!-- Tab Navigation -->
+        <nav class="menu-tabs" aria-label="Kategorie nabídky" role="tablist">
+          <button class="menu-tab active" role="tab" aria-selected="true" aria-controls="panel-kava" id="tab-kava">
+            Káva
+          </button>
+          <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-caj" id="tab-caj">
+            Čaj &amp; Horké nápoje
+          </button>
+          <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-studene" id="tab-studene">
+            Studené nápoje
+          </button>
+          <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-dezerty" id="tab-dezerty">
+            Dezerty
+          </button>
+          <button class="menu-tab" role="tab" aria-selected="false" aria-controls="panel-snidane" id="tab-snidane">
+            Snídaně &amp; Svačiny
+          </button>
+        </nav>
+
+        <!-- ─── PANEL: Káva ─────────────────────────────── -->
+        <div class="menu-panel" id="panel-kava" role="tabpanel" aria-labelledby="tab-kava">
+
+          <div class="menu-category-header reveal">
+            <span class="section-label">Poctivé espresso a více</span>
+            <h3>Káva</h3>
+            <p class="section-lead">Používáme 100% arabiku ze dvou odrůd, čerstvě mletou pro každou přípravu.</p>
+          </div>
+
+          <ul class="menu-list reveal" aria-label="Kávová nabídka">
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Espresso</h4>
+                <p class="menu-item__desc">Intenzivní a plný — z čerstvě mleté 100% arabiky.</p>
+              </div>
+              <p class="menu-item__price">45 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Dvojité espresso</h4>
+                <p class="menu-item__desc">Pro ty, kteří si libují v síle. Dvojitá dávka, plná chuť.</p>
+              </div>
+              <p class="menu-item__price">55 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Americano</h4>
+                <p class="menu-item__desc">Espresso prodloužené horkou vodou. Jemné a snadno pitné.</p>
+              </div>
+              <p class="menu-item__price">50 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Cappuccino</h4>
+                <p class="menu-item__desc">Espresso s jemně napěněným mlékem v klasickém poměru.</p>
+              </div>
+              <p class="menu-item__price">65 Kč</p>
+            </li>
+
+            <li class="menu-item menu-item--featured">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">
+                  Flat White
+                  <span class="menu-item__tag menu-item__tag--gold">&#9733;&nbsp;Nejoblíbenější</span>
+                </h4>
+                <p class="menu-item__desc">Dvojité espresso s hedvábnou texturou mléka — intenzita a jemnost v každém
+                  doušku.</p>
+              </div>
+              <p class="menu-item__price">70 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Caffè Latte</h4>
+                <p class="menu-item__desc">Espresso s hojností horkého mléka a tenkou vrstvou pěny.</p>
+              </div>
+              <p class="menu-item__price">75 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Latte Macchiato</h4>
+                <p class="menu-item__desc">Horké mléko s „kaňkou" espressa. Pro milovníky jemnějšího nápoje.</p>
+              </div>
+              <p class="menu-item__price">75 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Vídeňská káva</h4>
+                <p class="menu-item__desc">Espresso korunované šlehačkou — malý luxus každého dne.</p>
+              </div>
+              <p class="menu-item__price">70 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Turecká káva</h4>
+                <p class="menu-item__desc">Tradiční příprava v džezvě. Jemná a plná vůní.</p>
+              </div>
+              <p class="menu-item__price">50 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">
+                  Cold Brew
+                  <span class="menu-item__tag">Sezónní</span>
+                </h4>
+                <p class="menu-item__desc">12 hodin studeného louhování. Hedvábně hladký, bez hořkosti.</p>
+              </div>
+              <p class="menu-item__price">85 Kč</p>
+            </li>
+
+          </ul>
+
+          <p class="menu-note reveal">Přejete si rostlinné mléko? Ovesné, mandlové nebo sójové — příplatek 10 Kč.</p>
+
+        </div><!-- /#panel-kava -->
+
+        <!-- ─── PANEL: Čaj & Horké nápoje ───────────────── -->
+        <div class="menu-panel menu-panel--hidden" id="panel-caj" role="tabpanel" aria-labelledby="tab-caj" hidden>
+
+          <div class="menu-category-header reveal">
+            <span class="section-label">Zahřejte se</span>
+            <h3>Čaj &amp; Horké nápoje</h3>
+            <p class="section-lead">Výběr prémiových čajů Ronnefeldt a pečlivě připravené horké speciality.</p>
+          </div>
+
+          <ul class="menu-list reveal" aria-label="Čaje a horké nápoje">
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Čaj Ronnefeldt</h4>
+                <p class="menu-item__desc">Na výběr: English Breakfast, Earl Grey, ovocný, zelený, heřmánek nebo máta.
+                </p>
+              </div>
+              <p class="menu-item__price">55 Kč</p>
+            </li>
+
+            <li class="menu-item menu-item--featured">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">
+                  Matcha Latte
+                  <span class="menu-item__tag menu-item__tag--gold">&#9733;&nbsp;Trending</span>
+                </h4>
+                <p class="menu-item__desc">Japonský ceremonální zelený čaj s jemně napěněným mlékem.</p>
+              </div>
+              <p class="menu-item__price">85 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Horká čokoláda</h4>
+                <p class="menu-item__desc">Plná, krémová a bohatá — s dobrou čokoládou a špetkou skořice.</p>
+              </div>
+              <p class="menu-item__price">70 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Chai Latte</h4>
+                <p class="menu-item__desc">Kořeněná směs s kardamomem, zázvorem a skořicí, jemně napěněná s mlékem.</p>
+              </div>
+              <p class="menu-item__price">80 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">
+                  Svařené víno
+                  <span class="menu-item__tag">Sezónní</span>
+                </h4>
+                <p class="menu-item__desc">Podzimní specialita — červené víno s kořením a citrusy.</p>
+              </div>
+              <p class="menu-item__price">75 Kč</p>
+            </li>
+
+          </ul>
+
+        </div><!-- /#panel-caj -->
+
+        <!-- ─── PANEL: Studené nápoje ────────────────────── -->
+        <div class="menu-panel menu-panel--hidden" id="panel-studene" role="tabpanel" aria-labelledby="tab-studene"
+          hidden>
+
+          <div class="menu-category-header reveal">
+            <span class="section-label">Osvěžení</span>
+            <h3>Studené nápoje</h3>
+            <p class="section-lead">Domácí limonády, džusy a osvěžující nápoje na každé počasí.</p>
+          </div>
+
+          <ul class="menu-list reveal" aria-label="Studené nápoje">
+
+            <li class="menu-item menu-item--featured">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">
+                  Domácí limonáda
+                  <span class="menu-item__tag menu-item__tag--gold">&#9733;&nbsp;Letní hit</span>
+                </h4>
+                <p class="menu-item__desc">Citron, čerstvá máta a zázvor. Připravena denně ze čerstvého ovoce.</p>
+              </div>
+              <p class="menu-item__price">75 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Ledový čaj</h4>
+                <p class="menu-item__desc">Lehce slazený, s příchutí broskve nebo citronu.</p>
+              </div>
+              <p class="menu-item__price">65 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Smoothie dne</h4>
+                <p class="menu-item__desc">Sezonní kombinace čerstvého ovoce — zeptejte se obsluhy na dnešní variantu.
+                </p>
+              </div>
+              <p class="menu-item__price">90 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Džus 100%</h4>
+                <p class="menu-item__desc">Pomerančový nebo jablečný. 0,2 l.</p>
+              </div>
+              <p class="menu-item__price">45 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Soft drink</h4>
+                <p class="menu-item__desc">Coca-Cola, Sprite nebo Fanta. 0,33 l.</p>
+              </div>
+              <p class="menu-item__price">45 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Voda</h4>
+                <p class="menu-item__desc">Perlivá nebo neperlivá. 0,33 l / 0,5 l.</p>
+              </div>
+              <p class="menu-item__price">35 / 50 Kč</p>
+            </li>
+
+          </ul>
+
+        </div><!-- /#panel-studene -->
+
+        <!-- ─── PANEL: Dezerty ───────────────────────────── -->
+        <div class="menu-panel menu-panel--hidden" id="panel-dezerty" role="tabpanel" aria-labelledby="tab-dezerty"
+          hidden>
+
+          <div class="menu-category-header reveal">
+            <span class="section-label">Sladké pokušení</span>
+            <h3>Dezerty</h3>
+            <p class="section-lead">Domácí dezerty připravuje naše cukrářka Ivča čerstvě každý den s láskou.</p>
+          </div>
+
+          <ul class="menu-list reveal" aria-label="Dezerty">
+
+            <li class="menu-item menu-item--featured">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">
+                  Rafaelo dortík
+                  <span class="menu-item__tag menu-item__tag--gold">&#9733;&nbsp;Bestseller</span>
+                </h4>
+                <p class="menu-item__desc">Lehký a jemný — dokonale vyvážený, s hladkou krémovou kokosovou chutí.</p>
+              </div>
+              <p class="menu-item__price">75 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Cheesecake</h4>
+                <p class="menu-item__desc">Krémový s ovocnou zálivkou — jahoda, borůvka nebo mango dle sezóny.</p>
+              </div>
+              <p class="menu-item__price">80 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Čokoládový fondán</h4>
+                <p class="menu-item__desc">Teplý čokoládový košíček s tekutým středem, podávaný s vanilkovou zmrzlinou.
+                </p>
+              </div>
+              <p class="menu-item__price">90 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Dort týdne</h4>
+                <p class="menu-item__desc">Každý týden nová chuť — zeptejte se obsluhy, co Ivča připravila tentokrát.
+                </p>
+              </div>
+              <p class="menu-item__price">od 80 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Koláček s marmeládou</h4>
+                <p class="menu-item__desc">Domácí, křehký — podle babiččiny receptury. Ideální ke šálku čaje.</p>
+              </div>
+              <p class="menu-item__price">45 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Croissant</h4>
+                <p class="menu-item__desc">Máslový a křupavý. Samotný, nebo s marmeládou / máslem.</p>
+              </div>
+              <p class="menu-item__price">55 / 65 Kč</p>
+            </li>
+
+          </ul>
+
+          <p class="menu-note reveal">Příloha: šlehačka +15 Kč &nbsp;|&nbsp; kopečková zmrzlina +20 Kč</p>
+
+        </div><!-- /#panel-dezerty -->
+
+        <!-- ─── PANEL: Snídaně & Svačiny ─────────────────── -->
+        <div class="menu-panel menu-panel--hidden" id="panel-snidane" role="tabpanel" aria-labelledby="tab-snidane"
+          hidden>
+
+          <div class="menu-category-header reveal">
+            <span class="section-label">Ráno i odpoledne</span>
+            <h3>Snídaně &amp; Svačiny</h3>
+            <p class="section-lead">Vydatné a chutné — servírujeme od otevření po celý den.</p>
+          </div>
+
+          <ul class="menu-list reveal" aria-label="Snídaně a svačiny">
+
+            <li class="menu-item menu-item--featured">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">
+                  Avokádový toast
+                  <span class="menu-item__tag menu-item__tag--gold">&#9733;&nbsp;Favorit</span>
+                </h4>
+                <p class="menu-item__desc">Pečený žitný chléb, čerstvé avokádo, vajíčko, cherry rajčata a semínka.</p>
+              </div>
+              <p class="menu-item__price">145 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Granola s jogurtem</h4>
+                <p class="menu-item__desc">Domácí granola s řeckým jogurtem, čerstvým ovocem a lžičkou medu.</p>
+              </div>
+              <p class="menu-item__price">110 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Vejce na různé způsoby</h4>
+                <p class="menu-item__desc">Volské, míchaná nebo Benedikt. Servírováno s toastem a čerstvou zeleninou.
+                </p>
+              </div>
+              <p class="menu-item__price">120 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Toast se šunkou a sýrem</h4>
+                <p class="menu-item__desc">Zlatavý toast, kvalitní šunka, rozpuštěný ementál a hořčice.</p>
+              </div>
+              <p class="menu-item__price">95 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Tvarohový koláč s ovocem</h4>
+                <p class="menu-item__desc">Jemná tvarohová náplň na máslové základně se sezonním ovocem.</p>
+              </div>
+              <p class="menu-item__price">85 Kč</p>
+            </li>
+
+            <li class="menu-item">
+              <div class="menu-item__info">
+                <h4 class="menu-item__name">Ovocný salát</h4>
+                <p class="menu-item__desc">Čerstvé sezonní ovoce s mátou a lžičkou medu.</p>
+              </div>
+              <p class="menu-item__price">85 Kč</p>
+            </li>
+
+          </ul>
+
+          <p class="menu-note reveal">Snídaně podáváme od otevření do 11:30. Svačiny a jídla servírujeme celý den.</p>
+
+        </div><!-- /#panel-snidane -->
+
+        <!-- Allergen note -->
+        <div class="menu-allergens reveal">
+          <p><strong>Alergeny:</strong> Informace o alergenech jsou k dispozici na vyžádání u obsluhy. Vždy se ptejte,
+            pokud máte potravinovou alergii nebo intoleranci.</p>
+        </div>
+
+      </div>
+    </section><!-- /#nabidka -->
+
+    <!-- ─── BOTTOM CTA ───────────────────────────────────── -->
+    <section class="section section--alt menu-cta-section" aria-labelledby="cta-heading">
+      <div class="container">
+        <span class="section-label">Těšíme se na vás</span>
+        <h2 id="cta-heading" class="reveal">Přijďte se přesvědčit osobně</h2>
+        <p class="section-lead reveal" style="max-width: 520px; margin-inline: auto;">
+          Nabídka se průběžně mění — sledujte nás na sociálních sítích, nebo se rovnou zastavte.
+        </p>
+        <div class="menu-cta-btns reveal">
+          <a href="https://kavarna-karolina.choiceqr.com/booking" target="_blank" rel="noopener noreferrer"
+            class="btn btn--primary">Rezervovat místo</a>
+          <a href="onas.html" class="btn btn--ghost-dark">Poznat nás blíže</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================== -->
+  <!--  FOOTER                                               -->
+  <!-- ===================================================== -->
+  <footer class="site-footer" id="site-footer" role="contentinfo">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <p class="footer-brand__name">Kavárna Karolína</p>
+          <p class="footer-brand__tagline">...s námi cítíš víc</p>
+          <p class="footer-brand__desc">Útulná kavárna s příběhem. Přijďte na šálek dobré kávy, domácí dezert nebo si
+            rezervujte Bílý salónek pro vaši soukromou akci.</p>
+          <nav class="footer-social" aria-label="Sociální sítě">
+            <a href="#" class="footer-social__link" aria-label="Facebook" rel="noopener noreferrer" target="_blank">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg>
+            </a>
+            <a href="#" class="footer-social__link" aria-label="Instagram" rel="noopener noreferrer" target="_blank">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </a>
+          </nav>
+        </div>
+
+        <div>
+          <p class="footer-contact__heading">Kontakt</p>
+
+          <div class="footer-contact__item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>
+              <a href="https://www.google.com/maps/place/Kav%C3%A1rna+Karol%C3%ADna/@49.9742226,16.3946702,19.5z"
+                target="_blank" rel="noopener noreferrer">Lochmanova 1400, 562 01, Ústí nad Orlicí</a>
+            </span>
+          </div>
+
+          <div class="footer-contact__item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <span><a href="tel:+420778481839">+420 778 481 839</a></span>
+          </div>
+
+          <div class="footer-hours" aria-label="Otevírací doba">
+            <div class="footer-hours__row"><strong>Pondělí</strong><span>Zavřeno</span></div>
+            <div class="footer-hours__row"><strong>Út — Čt, Ne</strong><span>9:00 — 19:00</span></div>
+            <div class="footer-hours__row"><strong>Pá — So</strong><span>9:00 — 21:00</span></div>
+          </div>
+        </div>
+
+      </div><!-- /.footer-grid -->
+
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2024</span> Kavárna Karolína. Všechna práva vyhrazena.</span>
+        <span>Designed by FuxaStudio</span>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Sticky mobile CTA bar -->
+  <div class="sticky-cta sticky-cta--hidden" id="sticky-cta" aria-label="Rychlé akce">
+    <a href="tel:+420778481839" class="sticky-cta__btn sticky-cta__btn--phone" aria-label="Zavolat nám">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+      <span>Zavolat</span>
+    </a>
+    <a href="https://kavarna-karolina.choiceqr.com/booking" target="_blank" rel="noopener noreferrer"
+      class="sticky-cta__btn sticky-cta__btn--reserve">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+        <line x1="16" y1="2" x2="16" y2="6" />
+        <line x1="8" y1="2" x2="8" y2="6" />
+        <line x1="3" y1="10" x2="21" y2="10" />
+      </svg>
+      <span>Rezervovat</span>
+    </a>
+  </div>
+
+  <!-- Scroll-to-top button -->
+  <button class="scroll-top" id="scroll-top" aria-label="Přejít nahoru na začátek stránky">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+      stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Shared scripts (nav, lightbox, scroll, reveal) -->
+  <script src="script.js" defer></script>
+
+  <!-- Tab switching -->
+  <script>
+    (function () {
+      'use strict';
+
+      var tabs = Array.from(document.querySelectorAll('.menu-tab'));
+      var panels = Array.from(document.querySelectorAll('.menu-panel'));
+
+      function activateTab(tab) {
+        // Deactivate all
+        tabs.forEach(function (t) {
+          t.classList.remove('active');
+          t.setAttribute('aria-selected', 'false');
+        });
+        panels.forEach(function (p) {
+          p.classList.add('menu-panel--hidden');
+          p.setAttribute('hidden', '');
+        });
+
+        // Activate selected
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected', 'true');
+
+        var targetId = tab.getAttribute('aria-controls');
+        var panel = document.getElementById(targetId);
+        if (panel) {
+          panel.classList.remove('menu-panel--hidden');
+          panel.removeAttribute('hidden');
+
+          // Re-trigger reveal animations inside the newly shown panel
+          var reveals = Array.from(panel.querySelectorAll('.reveal:not(.visible)'));
+          reveals.forEach(function (el) { el.classList.add('visible'); });
+        }
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () { activateTab(tab); });
+
+        // Keyboard: arrow keys move between tabs
+        tab.addEventListener('keydown', function (e) {
+          var idx = tabs.indexOf(tab);
+          if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            var next = tabs[(idx + 1) % tabs.length];
+            next.focus();
+            activateTab(next);
+          } else if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            var prev = tabs[(idx - 1 + tabs.length) % tabs.length];
+            prev.focus();
+            activateTab(prev);
+          }
+        });
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
